@@ -12,4 +12,6 @@ A new chair will be decided on every quarter. It is the chair's responsibility t
 
 ### Membership of the committee
 
-Membership of the committee is on a rolling one year basis. If a member doesn't attend two meetings in a row without contacting the committee with a reasonable explanation, they will be removed from the committee.
+We will try to have at least one member from each UK DRI centre doing informatics. Currently if a member decides to step down they should make efforts to find a replacement.
+
+If a member doesn't attend two meetings in a row without contacting the committee with a reasonable explanation, they will be removed from the committee. Members are expected to check the Slack channel (#theme-esc-informatics) and emails from the committee.
