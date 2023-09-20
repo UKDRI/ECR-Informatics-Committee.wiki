@@ -8,8 +8,8 @@ Last updated by Charlotte Capitanchik Wed, Sep 13, 2023 3:31 PM
 * [Maryam Shoai](https://www.researchgate.net/profile/Maryam-Shoai) [UCL]
 * [Charlotte Capitanchik](https://charlottecapitanchik.com/) [KCL]
 * [Samaneh Kouchaki](https://www.surrey.ac.uk/people/samaneh-kouchaki) [Care Research & Technology]
+* [Dave Cash](https://www.ucl.ac.uk/drc/drc-people/research-staff/dr-david-cash) [UCL]
 
 ## Alumni committee members
 
 * [Cynthia Sandor](https://ukdri.ac.uk/team/cynthia-sandor) [Cardiff]
-* [Dave Cash](https://www.ucl.ac.uk/drc/drc-people/research-staff/dr-david-cash) [UCL]
